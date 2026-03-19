@@ -1,8 +1,8 @@
-# 🌀 WeatherVN - Hệ thống Dự báo và Theo dõi Bão (Storm Forecast & Tracking)
+#  WeatherVN - Hệ thống Dự báo và Theo dõi Bão (Storm Forecast & Tracking)
 
 Chào mừng bạn đến với **WeatherVN**, một hệ thống ứng dụng Trí tuệ Nhân tạo (Machine Learning) để dự báo quỹ đạo, cường độ và phân tích các cơn bão trong khu vực Biển Đông và lân cận. Hệ thống sử dụng dữ liệu thời gian thực từ GFS (NCEP) và GDACS để đưa ra các nhận định chính xác nhất.
 
-## 🚀 Tính năng chính
+##  Tính năng chính
 
 *   **Dự báo Real-time**: Tự động quét và phát hiện các nhiễu động nhiệt đới hoặc bão đang hoạt động.
 *   **Dự báo liên tục (24/7)**: Chế độ tự động tải dữ liệu GFS mới nhất mỗi 6 giờ và cập nhật dự báo hàng phút.
@@ -40,7 +40,7 @@ Hệ thống sử dụng **SQLite** làm cơ sở dữ liệu mặc định đ�
 
 ---
 
-## 📊 Dữ liệu Huấn luyện (Training Data)
+##  Dữ liệu Huấn luyện (Training Data)
 
 Để hệ thống có thể hoạt động và dự báo chính xác, bạn cần tải file dữ liệu huấn luyện và đặt đúng vị trí.
 
@@ -52,7 +52,7 @@ Hệ thống sử dụng **SQLite** làm cơ sở dữ liệu mặc định đ�
 
 ---
 
-## 🚦 Hướng dẫn Sử dụng
+##  Hướng dẫn Sử dụng
 
 Để khởi động hệ thống một cách dễ dàng nhất, hãy chạy file `START.bat` từ thư mục gốc. Một menu lựa chọn sẽ hiện ra:
 
@@ -64,11 +64,11 @@ Hệ thống sử dụng **SQLite** làm cơ sở dữ liệu mặc định đ�
 
 ### Cách truy cập Giao diện Web:
 Sau khi khởi động Web Server, hãy mở trình duyệt và truy cập:
-👉 `http://127.0.0.1:8000`
+ `http://127.0.0.1:8000`
 
 ---
 
-## 📁 Cấu trúc thư mục chính
+##  Cấu trúc thư mục chính
 
 *   `app.py`: File chính khởi chạy Flask Web Server.
 *   `START.bat`: Công cụ điều khiển hệ thống nhanh.
@@ -78,9 +78,9 @@ Sau khi khởi động Web Server, hãy mở trình duyệt và truy cập:
 
 ---
 
-## 📝 Ghi chú
+##  Ghi chú
 - Hệ thống yêu cầu kết nối Internet để tải dữ liệu GFS từ server NCEP.
 - Nếu bạn có GPU NVIDIA, hệ thống sẽ tự động sử dụng `cuda` để tăng tốc độ xử lý.
 
 ---
-*Phát triển bởi 🚀 Trong_Hieu & Team*
+*Phát triển bởi  Trong_Hieu & Team*
